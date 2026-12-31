@@ -136,6 +136,7 @@ $ yarn run clean
 ```
 
 - The desktop builds are located in the `dist` directory, and the web builds are found in the `web/.webpack` directory.
+- To load shared layouts and extensions from your own server, see [Remote layouts and extensions API](docs/remote-api.md).
 
 ## :warning: Note on Linux dependencies (.tar.gz only)
 
